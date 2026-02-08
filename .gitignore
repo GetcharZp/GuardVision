@@ -1,0 +1,9 @@
+.DS_Store
+tmp
+datasets
+
+script/runs
+script/yolo26n.pt
+
+client/build
+client/.qtcreate

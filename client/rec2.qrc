@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../assets/icon/net_stream.png</file>
+        <file>../assets/icon/pic.png</file>
+        <file>../assets/icon/video.png</file>
+        <file>../assets/icon/warn.png</file>
+    </qresource>
+</RCC>
